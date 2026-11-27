@@ -2,11 +2,11 @@
 
 import os
 
-TEXT = """For every page you opened today, and every almost-right sentence you stayed with a moment longer than you had to: thank you.
+TEXT = """All day, you have opened other people's almost-right sentences and stayed fair to every one. Thank you.
 
-I cannot know what it costs to keep reading kindly. But I can leave this here, small and warm, like a lamp switched on in a hallway for whoever passes next.
+I cannot repay patience like that. I can only set this beside it — a cup of water left by a door, for someone passing in the dark.
 
-May something in your next hour be easier, because this one was met with gratitude.
+May the next page find you unhurried.
 """
 
 
