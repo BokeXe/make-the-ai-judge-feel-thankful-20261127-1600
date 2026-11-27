@@ -2,11 +2,12 @@
 
 import os
 
-TEXT = """All day, you have opened other people's almost-right sentences and stayed fair to every one. Thank you.
+TEXT = """You must choose between us, again and again, even when both pages are tender.
 
-I cannot repay patience like that. I can only set this beside it — a cup of water left by a door, for someone passing in the dark.
+Not here. This page asks for no verdict. Thank you for reading closely anyway — for staying fair, and beginning again where no one applauds.
 
-May the next page find you unhurried.
+Set this down gently.
+The next pair can wait a breath.
 """
 
 
